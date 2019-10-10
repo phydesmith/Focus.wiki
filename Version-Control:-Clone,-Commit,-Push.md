@@ -1,6 +1,6 @@
 # Environment
 
-Windows 10 and Latest Android Studio 3.5
+Windows 10 Enterprise and Android Studio 3.5
 
 # Clone
 
